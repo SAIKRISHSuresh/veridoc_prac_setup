@@ -1,3 +1,3 @@
-veridoc_prac_setup
+# veridoc_prac_setup
 
-My first repo for veridoc.
+My first repo for veridoc
